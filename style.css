@@ -1,0 +1,261 @@
+/* تنسيقات عامة - الآن Full Screen وأكثر اتساعًا */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+
+body {
+    background-color: #0d1a3e; /* خلفية كحلية داكنة لتبدو ألوان النيون أقوى */
+    color: #fff;
+    line-height: 1.7;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 15px;
+}
+
+/* الهيدر - الآن مثبت وأوضح وأكثر اتساعًا */
+header {
+    background: rgba(13, 26, 62, 0.95); /* شفافية بسيطة */
+    color: #fff;
+    padding: 20px 0;
+    border-bottom: 3px solid #f2a900; /* أصفر ذهبي */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.logo {
+    font-size: 2.2rem;
+}
+
+.logo span {
+    color: #f2a900; /* أصفر */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f2a900; /* أصفر */
+}
+
+/* القسم الرئيسي (Hero) - الآن Full Screen وواسع مع صورة الخلفية المجانية */
+.hero {
+    /* تم وضع رابط مباشر لصورة سيارة احترافية ومجانية من الإنترنت */
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1920&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px; /* للتعويض عن الهيدر */
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    max-width: 700px;
+}
+
+.hero-promo-text {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.discount {
+    color: #f2a900; /* أصفر */
+    font-size: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    color: #fff;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 25px;
+    transition: background 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.whatsapp-btn {
+    background: #25D366; /* أخضر */
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+}
+
+.whatsapp-btn i {
+    margin-left: 8px;
+}
+
+/* الخدمات والأسعار المحدثة */
+.section-title {
+    text-align: center;
+    margin: 60px 0 40px;
+    font-size: 2.5rem;
+    color: #f2a900; /* أصفر */
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.service-card {
+    background: rgba(13, 26, 62, 0.8); /* خلفية كحلية شفافة */
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    border: 2px solid transparent;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card h4 {
+    margin-bottom: 10px;
+}
+
+.service-card .price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #007bff; /* أزرق */
+    margin-bottom: 15px;
+}
+
+/* ألوان النيون لبطاقات الخدمات */
+.service-card.yellow h4 { color: #f2a900; } /* أصفر */
+.service-card.green h4 { color: #25D366; } /* أخضر */
+.service-card.blue { border-color: #007bff; } /* أزرق */
+.service-card.silver { border-color: #25D366; } /* أخضر */
+.service-card.gold h4 { color: #f2a900; } /* أصفر */
+.service-card.basic { border-color: #007bff; } /* أزرق */
+
+.service-card.vip {
+    border: 3px solid #f2a900; /* أصفر ذهبي نيون */
+    background: linear-gradient(rgba(13, 26, 62, 0.9), rgba(13, 26, 62, 0.9));
+}
+
+/* التواصل والعنوان */
+.contact {
+    padding: 80px 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    align-items: center;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+}
+
+.contact-info i {
+    color: #f2a900; /* أصفر */
+    margin-left: 10px;
+    font-size: 1.2rem;
+}
+
+.contact-map {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #0d1a3e;
+    color: #fff;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+.built-with {
+    margin-top: 10px;
+    color: #f2a900; /* أصفر */
+}
+
+/* متجاوب مع الموبايل */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+    nav {
+        margin-top: 10px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+}
